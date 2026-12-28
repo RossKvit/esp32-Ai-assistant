@@ -2,6 +2,8 @@
 
 A push-to-talk voice assistant built on a classic ESP32. Hold a button, ask a question in Ukrainian, release it, and the answer is spoken back.
 
+<img src="docs/assembled.jpg" alt="Assembled assistant on a breadboard: ESP32, microphone, amplifier with speaker, OLED screen showing READY, two buttons and a volume knob" width="480">
+
 The ESP32 only listens and speaks. Speech understanding, the LLM and speech synthesis run on your own server, a Docker container on a computer in the same WiFi network.
 
 ```
@@ -158,7 +160,7 @@ include/    sound and network substitutes for the simulator
 server/     FastAPI server, Docker files, tests
 tools/      tests for the firmware HTTP client
 chips/      custom Wokwi modules
-docs/       wiring diagram, code of the earlier voice recorder
+docs/       wiring diagram, photo, code of the earlier voice recorder
 ```
 
 ## Privacy and security
