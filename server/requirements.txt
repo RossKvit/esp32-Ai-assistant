@@ -1,0 +1,12 @@
+# Прямі залежності, версії закріплено точно, щоб образ збирався однаково.
+fastapi==0.169.0
+uvicorn==0.58.0
+pydantic-settings==2.16.4
+google-genai==3.12.0
+# Пакет проєкту OHF-Voice/piper1-gpl (GPL-3.0-or-later); старий rhasspy/piper не розвивається.
+piper-tts==1.9.2
+# Рушій Piper: piper-tts сам дозволяє будь-яку версію 1.x.
+onnxruntime==1.32.0
+# Зміна частоти 22 050 → 16 000 Гц із фільтром; soxr працює з масивами numpy.
+soxr==1.2.0
+numpy==2.5.5

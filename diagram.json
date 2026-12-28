@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "author": "ESP32 AI assistant",
+  "editor": "wokwi",
+  "parts": [
+    {"type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {}},
+    {"type": "board-ssd1306", "id": "oled", "top": -30, "left": 210, "attrs": {"i2cAddress": "0x3c"}},
+    {"type": "wokwi-pushbutton", "id": "play", "top": 105, "left": 230, "attrs": {"color": "blue", "label": "PLAY (P)", "key": "p"}},
+    {"type": "wokwi-pushbutton", "id": "rec", "top": 195, "left": 230, "attrs": {"color": "red", "label": "REC (R)", "key": "r"}},
+    {"type": "wokwi-potentiometer", "id": "vol", "top": -140, "left": -230, "attrs": {"value": "700"}},
+    {"type": "chip-inmp441", "id": "mic", "top": 60, "left": -250, "attrs": {}},
+    {"type": "chip-max98357a", "id": "amp", "top": 190, "left": -250, "attrs": {}},
+    {"type": "wokwi-buzzer", "id": "spk", "top": 170, "left": -430, "attrs": {"volume": "0"}}
+  ],
+  "connections": [
+    ["esp:TX", "$serialMonitor:RX", "", []],
+    ["esp:RX", "$serialMonitor:TX", "", []],
+    ["oled:VCC", "esp:3V3", "red", ["v-38.4", "h-272", "v90.2"]],
+    ["oled:GND", "esp:GND.2", "black", ["v-9.6", "h-132.7", "v61.4"]],
+    ["oled:SCL", "esp:22", "gold", ["v-19.2", "h-142", "v90.2"]],
+    ["oled:SDA", "esp:21", "green", ["v-28.8", "h-141", "v128.6"]],
+    ["play:1.l", "esp:19", "blue", ["h-86", "v-21.6"]],
+    ["play:2.l", "esp:GND.3", "black", ["h-76", "v-50"]],
+    ["rec:1.l", "esp:18", "violet", ["h-106", "v-101.9"]],
+    ["rec:2.l", "esp:GND.3", "black", ["h-66", "v-140"]],
+    ["vol:VCC", "esp:3V3", "red", ["v19.2", "*", "h-20"]],
+    ["vol:SIG", "esp:34", "orange", ["v28.8", "*", "h-30"]],
+    ["vol:GND", "esp:GND.1", "black", ["v38.4", "*", "h-90"]],
+    ["mic:SCK", "esp:32", "gold", ["h10", "*", "h-40"]],
+    ["mic:SD", "esp:33", "green", ["h10", "*", "h-50"]],
+    ["mic:WS", "esp:25", "blue", ["h10", "*", "h-60"]],
+    ["mic:VDD", "esp:3V3", "red", ["h-15", "v-50", "*", "h-20"]],
+    ["mic:GND", "esp:GND.1", "black", ["h-25", "v70", "*", "h-90"]],
+    ["mic:LR", "mic:GND", "black", ["h-25"]],
+    ["amp:LRC", "esp:26", "blue", ["h10", "*", "h-50"]],
+    ["amp:BCLK", "esp:27", "gold", ["h10", "*", "h-40"]],
+    ["amp:DIN", "esp:13", "violet", ["h10", "*", "h-30"]],
+    ["amp:VIN", "esp:5V", "red", ["h-15", "v90", "*", "h-20"]],
+    ["amp:GND", "esp:GND.1", "black", ["h-25", "v-35", "*", "h-90"]],
+    ["amp:OUTP", "spk:2", "red", ["h-35", "*", "v20"]],
+    ["amp:OUTN", "spk:1", "gray", ["h-45", "*", "v30"]]
+  ]
+}

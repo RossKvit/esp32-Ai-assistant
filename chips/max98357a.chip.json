@@ -1,0 +1,16 @@
+{
+  "name": "MAX98357A",
+  "author": "ESP32 AI assistant",
+  "pins": [
+    "VIN",
+    "GND",
+    "OUTP",
+    "OUTN",
+    "",
+    "SD",
+    "GAIN",
+    "DIN",
+    "BCLK",
+    "LRC"
+  ]
+}

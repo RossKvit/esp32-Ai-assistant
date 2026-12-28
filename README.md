@@ -10,7 +10,7 @@ ESP32 ──voice (HTTP chunked)──▶ FastAPI server ──audio──▶ Ge
                                    └─ Piper: local text-to-speech
 ```
 
-> **Status:** the server has been tested end to end with the real Gemini API. The assistant firmware builds, and its HTTP client has been tested against the server from a Mac. Testing on the board is in progress.
+> **Status:** the server has been tested end to end with the real Gemini API. The assistant runs on the board: it answers spoken questions, and sound, screen and buttons have been checked by hand.
 
 ## Features
 
@@ -173,4 +173,3 @@ docs/       wiring diagram, code of the earlier voice recorder
 
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) text-to-speech is licensed under GPL-3.0-or-later. Keep this in mind if you distribute the Docker image.
 - The default voice is `uk_UA-tetiana-high` from [piper-voices](https://huggingface.co/rhasspy/piper-voices). Its training dataset is licensed under Apache 2.0.
-# esp32-Ai-assistant

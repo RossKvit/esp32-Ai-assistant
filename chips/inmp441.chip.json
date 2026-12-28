@@ -1,0 +1,12 @@
+{
+  "name": "INMP441",
+  "author": "ESP32 AI assistant",
+  "pins": [
+    "VDD",
+    "GND",
+    "LR",
+    "WS",
+    "SD",
+    "SCK"
+  ]
+}

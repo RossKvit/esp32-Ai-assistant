@@ -1,0 +1,14 @@
+# Симуляція у VS Code: спершу `pio run -e wokwi`, потім F1 → «Wokwi: Start Simulator»
+[wokwi]
+version = 1
+firmware = '.pio/build/wokwi/firmware.bin'
+elf = '.pio/build/wokwi/firmware.elf'
+
+# Модулі, яких немає у Wokwi: лише корпус і піни, без звуку (див. chips/make_chips.py)
+[[chip]]
+name = 'inmp441'
+binary = 'chips/inmp441.chip.wasm'
+
+[[chip]]
+name = 'max98357a'
+binary = 'chips/max98357a.chip.wasm'
